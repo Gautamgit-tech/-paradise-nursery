@@ -1,0 +1,111 @@
+.product-list-page {
+  min-height: 100vh;
+  background-color: #f6f1e6;
+  font-family: 'Manrope', sans-serif;
+  padding-bottom: 4rem;
+}
+
+.product-list-header {
+  text-align: center;
+  padding: 3.5rem 1.5rem 2rem;
+}
+
+.product-list-header h1 {
+  font-family: 'Fraunces', serif;
+  font-weight: 600;
+  font-size: 2.5rem;
+  color: #16342b;
+  margin-bottom: 0.5rem;
+}
+
+.product-list-header p {
+  color: #5a6b60;
+  font-size: 1.05rem;
+}
+
+.category-section {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 1.5rem 1.5rem 0.5rem;
+}
+
+.category-title {
+  font-family: 'Fraunces', serif;
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #16241d;
+  border-left: 6px solid;
+  padding-left: 0.9rem;
+  margin-bottom: 1.5rem;
+}
+
+.plant-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.plant-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 1.5rem;
+  text-align: center;
+  box-shadow: 0 4px 16px rgba(22, 52, 43, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.plant-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(22, 52, 43, 0.14);
+}
+
+.plant-thumbnail {
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.4rem;
+  margin: 0 auto 1rem;
+}
+
+.plant-name {
+  font-family: 'Fraunces', serif;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #16241d;
+  margin: 0 0 0.35rem;
+}
+
+.plant-price {
+  color: #5a6b60;
+  font-weight: 700;
+  margin-bottom: 1.1rem;
+}
+
+.add-to-cart-btn {
+  width: 100%;
+  padding: 0.65rem 0;
+  border: none;
+  border-radius: 999px;
+  background-color: #16342b;
+  color: #f6f1e6;
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.add-to-cart-btn:hover:not(:disabled) {
+  background-color: #c9a04f;
+  color: #16241d;
+}
+
+.add-to-cart-btn.added,
+.add-to-cart-btn:disabled {
+  background-color: #d9d2c1;
+  color: #7a7466;
+  cursor: not-allowed;
+}

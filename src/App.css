@@ -1,0 +1,114 @@
+:root {
+  --forest-deep: #16342b;
+  --forest-mid: #2f5d4c;
+  --sage: #7fa896;
+  --cream: #f6f1e6;
+  --gold: #c9a04f;
+  --text-dark: #16241d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Manrope', sans-serif;
+  color: var(--text-dark);
+}
+
+.landing-page {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 4vw 6vw;
+
+  /* Background image for the Paradise Nursery landing page */
+  background-image:
+    linear-gradient(120deg, rgba(15, 32, 25, 0.82) 10%, rgba(15, 32, 25, 0.35) 55%, rgba(15, 32, 25, 0.75) 100%),
+    url('https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1740&q=80');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.landing-content {
+  max-width: 640px;
+  color: var(--cream);
+}
+
+.landing-eyebrow {
+  display: inline-block;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--gold);
+  border: 1px solid rgba(201, 160, 79, 0.6);
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  margin-bottom: 1.5rem;
+}
+
+.landing-title {
+  font-family: 'Fraunces', serif;
+  font-weight: 600;
+  font-size: clamp(2.75rem, 6vw, 4.5rem);
+  line-height: 1.03;
+  margin: 0 0 1.25rem 0;
+}
+
+.landing-title em {
+  font-style: italic;
+  color: var(--gold);
+}
+
+.landing-tagline {
+  font-size: 1.15rem;
+  line-height: 1.6;
+  color: rgba(246, 241, 230, 0.88);
+  margin-bottom: 2.5rem;
+  max-width: 480px;
+}
+
+.get-started-btn {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: 0.02em;
+  color: var(--forest-deep);
+  background-color: var(--cream);
+  border: none;
+  padding: 0.95rem 2.2rem;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.get-started-btn:hover {
+  background-color: var(--gold);
+  transform: translateY(-2px);
+}
+
+.get-started-btn:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
+}
+
+@media (max-width: 640px) {
+  .landing-page {
+    align-items: center;
+    text-align: center;
+    padding: 8vw 6vw;
+  }
+  .landing-content {
+    max-width: 100%;
+  }
+  .landing-tagline {
+    max-width: 100%;
+  }
+}

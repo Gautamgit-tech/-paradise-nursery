@@ -1,0 +1,78 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.1rem 2.5rem;
+  background-color: #16342b;
+  color: #f6f1e6;
+  font-family: 'Manrope', sans-serif;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.nav-brand {
+  font-family: 'Fraunces', serif;
+  font-size: 1.35rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.nav-links > span {
+  cursor: pointer;
+  opacity: 0.9;
+  transition: opacity 0.2s ease;
+}
+
+.nav-links > span:hover {
+  opacity: 1;
+  color: #c9a04f;
+}
+
+.nav-cart {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  background-color: rgba(246, 241, 230, 0.1);
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+}
+
+.cart-icon {
+  font-size: 1.05rem;
+}
+
+.cart-count {
+  background-color: #c9a04f;
+  color: #16241d;
+  border-radius: 999px;
+  padding: 0.1rem 0.55rem;
+  font-size: 0.8rem;
+  font-weight: 800;
+  min-width: 1.4rem;
+  text-align: center;
+}
+
+@media (max-width: 640px) {
+  .navbar {
+    flex-direction: column;
+    gap: 0.8rem;
+    padding: 1rem 1.2rem;
+  }
+  .nav-links {
+    gap: 1.2rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
